@@ -1,0 +1,32 @@
+/*DBを新規作成*/
+CREATE DATABASE kadai4DB;
+
+/*使うDBを指定*/
+USE kadai4DB;
+
+/*DB内のProductテーブルを新規作成*/
+CREATE TABLE Product(
+pid CHAR(4) NOT NULL,
+pname VARCHAR(64) DEFAULT NULL,
+price INT DEFAULT NULL,
+pmaker VARCHAR(64) DEFAULT NULL,
+size VARCHAR(4) DEFAULT NULL,
+bonus INT,
+seller VARCHAR(64) DEFAULT NULL,
+PRIMARY KEY (pid)
+); 
+
+
+/*DB内のProductテーブルを新規作成*/
+CREATE TABLE User(
+uid CHAR(4) NOT NULL,
+password VARCHAR(10) DEFAULT NULL,
+uname VARCHAR(64) DEFAULT NULL,
+age INT DEFAULT 0,
+umail VARCHAR(64) DEFAULT NULL,
+PRIMARY KEY (uid)
+); 
+
+SELECT * FROM User;
+
+SELECT * FROM Product;
